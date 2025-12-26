@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>System Snapshot | Integrative Care Assessment</title>
+    <meta name="description" content="An evidence-based insight tool to understand physiological patterns and system regulation for humans and companion animals.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Intro Section -->
+        <header class="intro-section">
+            <h1 class="main-title">System Snapshot</h1>
+            <div class="intro-content">
+                <p class="intro-text">This is not a diagnosis. There are no right or wrong answers.</p>
+                <p class="intro-text">This tool is designed to understand patterns in your system's regulation, not to label conditions.</p>
+                <p class="intro-subtext">Takes approximately 3 minutes</p>
+            </div>
+        </header>
+
+        <!-- Live Insight Preview Panel -->
+        <aside class="insight-preview" id="insightPreview">
+            <div class="insight-header">
+                <svg class="insight-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                    <path d="M10 2C5.58172 2 2 5.58172 2 10C2 14.4183 5.58172 18 10 18C14.4183 18 18 14.4183 18 10C18 5.58172 14.4183 2 10 2Z" stroke="currentColor" stroke-width="1.5"/>
+                    <path d="M10 6V10L13 13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                </svg>
+                <h3>Live Insight</h3>
+            </div>
+            <p class="insight-text" id="insightText">Begin selecting indicators to build a clearer picture...</p>
+            <div class="insight-progress">
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+                <span class="progress-label" id="progressLabel">0 of 15 indicators selected</span>
+            </div>
+        </aside>
+
+        <!-- Assessment Modules -->
+        <main class="assessment-main">
+            
+            <!-- Module 1: Regulation & Stress -->
+            <section class="module">
+                <div class="module-header">
+                    <svg class="module-icon" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+                        <path d="M2 17L12 22L22 17" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+                        <path d="M2 12L12 17L22 12" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+                    </svg>
+                    <h2 class="module-title">Regulation & Stress</h2>
+                </div>
+                
+                <div class="status-card" data-indicator="stress-response">
+                    <h3 class="card-title">Stress Response</h3>
+                    <p class="card-description">How your system responds to daily demands and pressures</p>
+                    <div class="options-grid">
+                        <button class="option-btn" data-value="1">Stable and consistent</button>
+                        <button class="option-btn" data-value="2">Mildly reactive</button>
+                        <button class="option-btn" data-value="3">Frequently overwhelmed</button>
+                        <button class="option-btn" data-value="4">Severely dysregulated</button>
+                    </div>
+                </div>
+
+                <div class="status-card" data-indicator="recovery-capacity">
+                    <h3 class="card-title">Recovery Capacity</h3>
+                    <p class="card-description">Your ability to return to baseline after stressful events</p>
+                    <div class="options-grid">
+                        <button class="option-btn" data-value="1">Quick and complete</button>
+                        <button class="option-btn" data-value="2">Somewhat delayed</button>
+                        <button class="option-btn" data-value="3">Prolonged difficulty</button>
+                        <button class="option-btn" data-value="4">Minimal recovery</button>
+                    </div>
+                </div>
+
+                <div class="status-card" data-indicator="nervous-system">
+                    <h3 class="card-title">Nervous System State</h3>
+                    <p class="card-description">Overall tone and balance of your autonomic nervous system</p>
+                    <div class="options-grid">
+                        <button class="option-btn" data-value="1">Balanced and flexible</button>
+                        <button class="option-btn" data-value="2">Slightly elevated</button>
+                        <button class="option-btn" data-value="3">Chronically activated</button>
+                        <button class="option-btn" data-value="4">Highly dysregulated</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Banner 1 -->
+            <div class="banner educational">
+                <div class="banner-content">
+                    <h3 class="banner-title">Why Symptoms Overlap</h3>
+                    <p class="banner-text">Many seemingly unrelated symptoms share common physiological roots. Stress, sleep, and inflammation often create cascading effects across multiple body systems.</p>
+                </div>
+            </div>
+
+            <!-- Module 2: Sleep & Energy -->
+            <section class="module">
+                <div class="module-header">
+                    <svg class="module-icon" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+                    </svg>
+                    <h2 class="module-title">Sleep & Energy</h2>
+                </div>
+                
+                <div class="status-card" data-indicator="sleep-quality">
+                    <h3 class="card-title">Sleep Quality</h3>
+                    <p class="card-description">Depth, continuity, and restorative nature of your sleep</p>
+                    <div class="options-grid">
+                        <button class="option-btn" data-value="1">Deep and restorative</button>
+                        <button class="option-btn" data-value="2">Occasionally disrupted</button>
+                        <button class="option-btn" data-value="3">Frequently fragmented</button>
+                        <button class="option-btn" data-value="4">Severely impaired</button>
+                    </div>
+                </div>
+
+                <div class="status-card" data-indicator="energy-levels">
+                    <h3 class="card-title">Energy Levels</h3>
+                    <p class="card-description">Sustained vitality and stamina throughout the day</p>
+                    <div class="options-grid">
+                        <button class="option-btn" data-value="1">Consistent and strong</button>
+                        <button class="option-btn" data-value="2">Mild fluctuations</button>
+                        <button class="option-btn" data-value="3">Frequent crashes</button>
+                        <button class="option-btn" data-value="4">Chronic depletion</button>
+                    </div>
+                </div>
+
+                <div class="status-card" data-indicator="circadian-rhythm">
+                    <h3 class="card-title">Circadian Rhythm</h3>
+                    <p class="card-description">Alignment of your sleep-wake cycle with natural patterns</p>
+                    <div class="options-grid">
+                        <button class="option-btn" data-value="1">Well-aligned</button>
+                        <button class="option-btn" data-value="2">Slightly irregular</button>
+                        <button class="option-btn" data-value="3">Significantly disrupted</button>
+                        <button class="option-btn" data-value="4">Severely misaligned</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Infographic 1 -->
+            <div class="infographic">
+                <div class="infographic-content">
+                    <h3 class="infographic-title">System Regulation Flow</h3>
+                    <div class="flow-diagram">
+                        <div class="flow-item">
+                            <div class="flow-circle">Stress Input</div>
+                            <div class="flow-arrow">→</div>
+                        </div>
+                        <div class="flow-item">
+                            <div class="flow-circle">Nervous System</div>
+                            <div class="flow-arrow">→</div>
+                        </div>
+                        <div class="flow-item">
+                            <div class="flow-circle">Physiological Response</div>
+                            <div class="flow-arrow">→</div>
+                        </div>
+                        <div class="flow-item">
+                            <div class="flow-circle">Recovery</div>
+                        </div>
+                    </div>
+                    <p class="infographic-caption">Understanding how your body processes and responds to demands</p>
+                </div>
+            </div>
+
+            <!-- Module 3: Physical Load & Pain -->
+            <section class="module">
+                <div class="module-header">
+                    <svg class="module-icon" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <path d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2Z" stroke="currentColor" stroke-width="1.5"/>
+                        <path d="M12 6V12L16 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                    </svg>
+                    <h2 class="module-title">Physical Load & Pain</h2>
+                </div>
+                
+                <div class="status-card" data-indicator="pain-levels">
+                    <h3 class="card-title">Pain Levels</h3>
+                    <p class="card-description">Frequency and intensity of physical discomfort</p>
+                    <div class="options-grid">
+                        <button class="option-btn" data-value="1">Minimal or absent</button>
+                        <button class="option-btn" data-value="2">Occasional mild pain</button>
+                        <button class="option-btn" data-value="3">Regular moderate pain</button>
+                        <button class="option-btn" data-value="4">Persistent severe pain</button>
+                    </div>
+                </div>
+
+                <div class="status-card" data-indicator="inflammation">
+                    <h3 class="card-title">Inflammation Markers</h3>
+                    <p class="card-description">Signs of systemic or localized inflammatory response</p>
+                    <div class="options-grid">
+                        <button class="option-btn" data-value="1">Well-controlled</button>
+                        <button class="option-btn" data-value="2">Mildly elevated</button>
+                        <button class="option-btn" data-value="3">Frequently active</button>
+                        <button class="option-btn" data-value="4">Chronically high</button>
+                    </div>
+                </div>
+
+                <div class="status-card" data-indicator="physical-resilience">
+                    <h3 class="card-title">Physical Resilience</h3>
+                    <p class="card-description">Your body's ability to handle physical demands</p>
+                    <div class="options-grid">
+                        <button class="option-btn" data-value="1">Strong and adaptive</button>
+                        <button class="option-btn" data-value="2">Somewhat limited</button>
+                        <button class="option-btn" data-value="3">Frequently strained</button>
+                        <button class="option-btn" data-value="4">Severely compromised</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Banner 2 -->
+            <div class="banner authority">
+                <div class="banner-content">
+                    <h3 class="banner-title">Evidence-Led, Physiology-Based</h3>
+                    <p class="banner-text">Our approach is grounded in current research on stress physiology, neuroendocrine function, and integrative care principles for both humans and companion animals.</p>
+                </div>
+            </div>
+
+            <!-- Module 4: Digestive & Immune -->
+            <section class="module">
+                <div class="module-header">
+                    <svg class="module-icon" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <path d="M4.5 16.5C3 14 3 11.5 3 9C3 5.5 5.5 3 9 3C11.5 3 14 3 16.5 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                        <path d="M16.5 19.5C19 18 19.5 15.5 19.5 13C19.5 9.5 17 7 13.5 7C11 7 8.5 7 6 8.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                    </svg>
+                    <h2 class="module-title">Digestive & Immune</h2>
+                </div>
+                
+                <div class="status-card" data-indicator="digestive-function">
+                    <h3 class="card-title">Digestive Function</h3>
+                    <p class="card-description">Regularity, comfort, and efficiency of digestion</p>
+                    <div class="options-grid">
+                        <button class="option-btn" data-value="1">Smooth and regular</button>
+                        <button class="option-btn" data-value="2">Occasionally irregular</button>
+                        <button class="option-btn" data-value="3">Frequently disrupted</button>
+                        <button class="option-btn" data-value="4">Severely impaired</button>
+                    </div>
+                </div>
+
+                <div class="status-card" data-indicator="immune-response">
+                    <h3 class="card-title">Immune Response</h3>
+                    <p class="card-description">Frequency of illness and recovery time</p>
+                    <div class="options-grid">
+                        <button class="option-btn" data-value="1">Robust and balanced</button>
+                        <button class="option-btn" data-value="2">Mildly reactive</button>
+                        <button class="option-btn" data-value="3">Frequently challenged</button>
+                        <button class="option-btn" data-value="4">Chronically compromised</button>
+                    </div>
+                </div>
+
+                <div class="status-card" data-indicator="gut-brain-axis">
+                    <h3 class="card-title">Gut-Brain Connection</h3>
+                    <p class="card-description">Relationship between digestive comfort and mental state</p>
+                    <div class="options-grid">
+                        <button class="option-btn" data-value="1">Well-integrated</button>
+                        <button class="option-btn" data-value="2">Occasionally reactive</button>
+                        <button class="option-btn" data-value="3">Frequently linked</button>
+                        <button class="option-btn" data-value="4">Highly interdependent</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Banner 3 -->
+            <div class="banner promotional">
+                <div class="banner-content">
+                    <h3 class="banner-title">Structured Care for Humans & Companion Animals</h3>
+                    <p class="banner-text">We provide evidence-based integrative care that addresses the whole system, recognizing the interconnected nature of physiological health.</p>
+                </div>
+            </div>
+
+            <!-- Module 5: Cognitive & Emotional Load -->
+            <section class="module">
+                <div class="module-header">
+                    <svg class="module-icon" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <path d="M9.5 2C8.67157 2 8 2.67157 8 3.5V4.5C8 5.32843 8.67157 6 9.5 6H14.5C15.3284 6 16 5.32843 16 4.5V3.5C16 2.67157 15.3284 2 14.5 2H9.5Z" stroke="currentColor" stroke-width="1.5"/>
+                        <path d="M6 6H18C19.1046 6 20 6.89543 20 8V20C20 21.1046 19.1046 22 18 22H6C4.89543 22 4 21.1046 4 20V8C4 6.89543 4.89543 6 6 6Z" stroke="currentColor" stroke-width="1.5"/>
+                        <path d="M9 11H15M9 15H13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                    </svg>
+                    <h2 class="module-title">Cognitive & Emotional Load</h2>
+                </div>
+                
+                <div class="status-card" data-indicator="mental-clarity">
+                    <h3 class="card-title">Mental Clarity</h3>
+                    <p class="card-description">Focus, concentration, and cognitive sharpness</p>
+                    <div class="options-grid">
+                        <button class="option-btn" data-value="1">Clear and sharp</button>
+                        <button class="option-btn" data-value="2">Occasionally foggy</button>
+                        <button class="option-btn" data-value="3">Frequently impaired</button>
+                        <button class="option-btn" data-value="4">Severely diminished</button>
+                    </div>
+                </div>
+
+                <div class="status-card" data-indicator="emotional-regulation">
+                    <h3 class="card-title">Emotional Regulation</h3>
+                    <p class="card-description">Stability and flexibility of emotional responses</p>
+                    <div class="options-grid">
+                        <button class="option-btn" data-value="1">Stable and balanced</button>
+                        <button class="option-btn" data-value="2">Mildly reactive</button>
+                        <button class="option-btn" data-value="3">Frequently volatile</button>
+                        <button class="option-btn" data-value="4">Severely dysregulated</button>
+                    </div>
+                </div>
+
+                <div class="status-card" data-indicator="cognitive-load">
+                    <h3 class="card-title">Cognitive Load</h3>
+                    <p class="card-description">Mental demands and processing capacity</p>
+                    <div class="options-grid">
+                        <button class="option-btn" data-value="1">Well-managed</button>
+                        <button class="option-btn" data-value="2">Occasionally strained</button>
+                        <button class="option-btn" data-value="3">Frequently overwhelmed</button>
+                        <button class="option-btn" data-value="4">Chronically exceeded</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Outcome & Guidance Panel -->
+            <section class="outcome-panel" id="outcomePanel">
+                <div class="outcome-header">
+                    <h2 class="outcome-title">What this snapshot suggests</h2>
+                </div>
+                <div class="outcome-content" id="outcomeContent">
+                    <!-- Dynamically populated based on score -->
+                </div>
+            </section>
+
+            <!-- CTA Section -->
+            <section class="cta-section">
+                <div class="cta-primary">
+                    <h3 class="cta-title">Get a structured explanation of your snapshot</h3>
+                    <p class="cta-description">Work with our team to understand these patterns and develop a personalized approach to regulation and recovery.</p>
+                    <button class="cta-btn primary">Schedule a Consultation</button>
+                </div>
+                <div class="cta-secondary">
+                    <p class="cta-secondary-text">Not ready to schedule?</p>
+                    <button class="cta-btn secondary">Ask a Question First</button>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
