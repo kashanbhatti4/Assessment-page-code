@@ -1,15 +1,18 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>System Snapshot | Integrative Care Assessment</title>
-    <meta name="description" content="An evidence-based insight tool to understand physiological patterns and system regulation for humans and companion animals.">
+    <meta name="description"
+        content="An evidence-based insight tool to understand physiological patterns and system regulation for humans and companion animals.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
     <div class="dashboard-container">
         <!-- Intro Section -->
@@ -17,8 +20,11 @@
             <h1 class="main-title">System Snapshot</h1>
             <div class="intro-content">
                 <p class="intro-text">This is not a diagnosis. There are no right or wrong answers.</p>
-                <p class="intro-text">This tool is designed to understand patterns in your system's regulation, not to label conditions.</p>
+                <p class="intro-text">This tool is designed to understand patterns in your system's regulation, not to
+                    label conditions.</p>
                 <p class="intro-subtext">Takes approximately 3 minutes</p>
+                <p class="intro-subtext" style="font-size: 0.85rem; margin-top: 0.5rem; opacity: 0.8;">You can change
+                    any selection at any time.</p>
             </div>
         </header>
 
@@ -26,12 +32,16 @@
         <aside class="insight-preview" id="insightPreview">
             <div class="insight-header">
                 <svg class="insight-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
-                    <path d="M10 2C5.58172 2 2 5.58172 2 10C2 14.4183 5.58172 18 10 18C14.4183 18 18 14.4183 18 10C18 5.58172 14.4183 2 10 2Z" stroke="currentColor" stroke-width="1.5"/>
-                    <path d="M10 6V10L13 13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                    <path
+                        d="M10 2C5.58172 2 2 5.58172 2 10C2 14.4183 5.58172 18 10 18C14.4183 18 18 14.4183 18 10C18 5.58172 14.4183 2 10 2Z"
+                        stroke="currentColor" stroke-width="1.5" />
+                    <path d="M10 6V10L13 13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
                 </svg>
                 <h3>Live Insight</h3>
             </div>
-            <p class="insight-text" id="insightText">Begin selecting indicators to build a clearer picture...</p>
+            <p class="insight-text" id="insightText">Select indicators to build a clearer picture of your system.</p>
+            <p style="font-size: 0.85rem; color: rgba(255, 255, 255, 0.7); margin-top: -1rem; margin-bottom: 2rem;">Your
+                selections update this snapshot in real time.</p>
             <div class="insight-progress">
                 <div class="progress-bar">
                     <div class="progress-fill" id="progressFill"></div>
@@ -42,18 +52,23 @@
 
         <!-- Assessment Modules -->
         <main class="assessment-main">
-            
+
             <!-- Module 1: Regulation & Stress -->
             <section class="module">
                 <div class="module-header">
                     <svg class="module-icon" width="24" height="24" viewBox="0 0 24 24" fill="none">
-                        <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
-                        <path d="M2 17L12 22L22 17" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
-                        <path d="M2 12L12 17L22 12" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+                        <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="currentColor" stroke-width="1.5"
+                            stroke-linejoin="round" />
+                        <path d="M2 17L12 22L22 17" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
+                        <path d="M2 12L12 17L22 12" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
                     </svg>
-                    <h2 class="module-title">Regulation & Stress</h2>
+                    <div>
+                        <h2 class="module-title">Regulation & Stress</h2>
+                        <p style="font-size: 0.9rem; color: var(--color-text-tertiary); margin-top: 4px;">This section
+                            maps how your nervous system responds and returns to baseline.</p>
+                    </div>
                 </div>
-                
+
                 <div class="status-card" data-indicator="stress-response">
                     <h3 class="card-title">Stress Response</h3>
                     <p class="card-description">How your system responds to daily demands and pressures</p>
@@ -88,11 +103,21 @@
                 </div>
             </section>
 
+            <!-- Reinforcement Message (Hidden by default) -->
+            <div id="mod1-reinforcement" class="banner educational"
+                style="display: none; margin-bottom: 2rem; background: #F8FAFB; border-color: var(--color-border);">
+                <div class="banner-content">
+                    <p class="banner-text" style="color: var(--color-text-secondary);">You’re building a clearer picture
+                        of how your system responds across different demands.</p>
+                </div>
+            </div>
+
             <!-- Banner 1 -->
             <div class="banner educational">
                 <div class="banner-content">
                     <h3 class="banner-title">Why Symptoms Overlap</h3>
-                    <p class="banner-text">Many seemingly unrelated symptoms share common physiological roots. Stress, sleep, and inflammation often create cascading effects across multiple body systems.</p>
+                    <p class="banner-text">Many seemingly unrelated symptoms share common physiological roots. Stress,
+                        sleep, and inflammation often create cascading effects across multiple body systems.</p>
                 </div>
             </div>
 
@@ -100,11 +125,16 @@
             <section class="module">
                 <div class="module-header">
                     <svg class="module-icon" width="24" height="24" viewBox="0 0 24 24" fill="none">
-                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" stroke="currentColor"
+                            stroke-width="1.5" stroke-linejoin="round" />
                     </svg>
-                    <h2 class="module-title">Sleep & Energy</h2>
+                    <div>
+                        <h2 class="module-title">Sleep & Energy</h2>
+                        <p style="font-size: 0.9rem; color: var(--color-text-tertiary); margin-top: 4px;">This section
+                            looks at recovery quality, sleep consistency, and daytime capacity.</p>
+                    </div>
                 </div>
-                
+
                 <div class="status-card" data-indicator="sleep-quality">
                     <h3 class="card-title">Sleep Quality</h3>
                     <p class="card-description">Depth, continuity, and restorative nature of your sleep</p>
@@ -168,12 +198,18 @@
             <section class="module">
                 <div class="module-header">
                     <svg class="module-icon" width="24" height="24" viewBox="0 0 24 24" fill="none">
-                        <path d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2Z" stroke="currentColor" stroke-width="1.5"/>
-                        <path d="M12 6V12L16 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                        <path
+                            d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2Z"
+                            stroke="currentColor" stroke-width="1.5" />
+                        <path d="M12 6V12L16 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
                     </svg>
-                    <h2 class="module-title">Physical Load & Pain</h2>
+                    <div>
+                        <h2 class="module-title">Physical Load & Pain</h2>
+                        <p style="font-size: 0.9rem; color: var(--color-text-tertiary); margin-top: 4px;">This section
+                            reflects physical strain, inflammation signals, and resilience.</p>
+                    </div>
                 </div>
-                
+
                 <div class="status-card" data-indicator="pain-levels">
                     <h3 class="card-title">Pain Levels</h3>
                     <p class="card-description">Frequency and intensity of physical discomfort</p>
@@ -212,7 +248,9 @@
             <div class="banner authority">
                 <div class="banner-content">
                     <h3 class="banner-title">Evidence-Led, Physiology-Based</h3>
-                    <p class="banner-text">Our approach is grounded in current research on stress physiology, neuroendocrine function, and integrative care principles for both humans and companion animals.</p>
+                    <p class="banner-text">Our approach is grounded in current research on stress physiology,
+                        neuroendocrine function, and integrative care principles for both humans and companion animals.
+                    </p>
                 </div>
             </div>
 
@@ -220,12 +258,18 @@
             <section class="module">
                 <div class="module-header">
                     <svg class="module-icon" width="24" height="24" viewBox="0 0 24 24" fill="none">
-                        <path d="M4.5 16.5C3 14 3 11.5 3 9C3 5.5 5.5 3 9 3C11.5 3 14 3 16.5 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-                        <path d="M16.5 19.5C19 18 19.5 15.5 19.5 13C19.5 9.5 17 7 13.5 7C11 7 8.5 7 6 8.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                        <path d="M4.5 16.5C3 14 3 11.5 3 9C3 5.5 5.5 3 9 3C11.5 3 14 3 16.5 4.5" stroke="currentColor"
+                            stroke-width="1.5" stroke-linecap="round" />
+                        <path d="M16.5 19.5C19 18 19.5 15.5 19.5 13C19.5 9.5 17 7 13.5 7C11 7 8.5 7 6 8.5"
+                            stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
                     </svg>
-                    <h2 class="module-title">Digestive & Immune</h2>
+                    <div>
+                        <h2 class="module-title">Digestive & Immune</h2>
+                        <p style="font-size: 0.9rem; color: var(--color-text-tertiary); margin-top: 4px;">This section
+                            maps digestive stability, immune load, and gut–brain interaction.</p>
+                    </div>
                 </div>
-                
+
                 <div class="status-card" data-indicator="digestive-function">
                     <h3 class="card-title">Digestive Function</h3>
                     <p class="card-description">Regularity, comfort, and efficiency of digestion</p>
@@ -264,7 +308,8 @@
             <div class="banner promotional">
                 <div class="banner-content">
                     <h3 class="banner-title">Structured Care for Humans & Companion Animals</h3>
-                    <p class="banner-text">We provide evidence-based integrative care that addresses the whole system, recognizing the interconnected nature of physiological health.</p>
+                    <p class="banner-text">We provide evidence-based integrative care that addresses the whole system,
+                        recognizing the interconnected nature of physiological health.</p>
                 </div>
             </div>
 
@@ -272,13 +317,21 @@
             <section class="module">
                 <div class="module-header">
                     <svg class="module-icon" width="24" height="24" viewBox="0 0 24 24" fill="none">
-                        <path d="M9.5 2C8.67157 2 8 2.67157 8 3.5V4.5C8 5.32843 8.67157 6 9.5 6H14.5C15.3284 6 16 5.32843 16 4.5V3.5C16 2.67157 15.3284 2 14.5 2H9.5Z" stroke="currentColor" stroke-width="1.5"/>
-                        <path d="M6 6H18C19.1046 6 20 6.89543 20 8V20C20 21.1046 19.1046 22 18 22H6C4.89543 22 4 21.1046 4 20V8C4 6.89543 4.89543 6 6 6Z" stroke="currentColor" stroke-width="1.5"/>
-                        <path d="M9 11H15M9 15H13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                        <path
+                            d="M9.5 2C8.67157 2 8 2.67157 8 3.5V4.5C8 5.32843 8.67157 6 9.5 6H14.5C15.3284 6 16 5.32843 16 4.5V3.5C16 2.67157 15.3284 2 14.5 2H9.5Z"
+                            stroke="currentColor" stroke-width="1.5" />
+                        <path
+                            d="M6 6H18C19.1046 6 20 6.89543 20 8V20C20 21.1046 19.1046 22 18 22H6C4.89543 22 4 21.1046 4 20V8C4 6.89543 4.89543 6 6 6Z"
+                            stroke="currentColor" stroke-width="1.5" />
+                        <path d="M9 11H15M9 15H13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
                     </svg>
-                    <h2 class="module-title">Cognitive & Emotional Load</h2>
+                    <div>
+                        <h2 class="module-title">Cognitive & Emotional Load</h2>
+                        <p style="font-size: 0.9rem; color: var(--color-text-tertiary); margin-top: 4px;">This section
+                            reflects mental clarity, emotional stability, and processing capacity.</p>
+                    </div>
                 </div>
-                
+
                 <div class="status-card" data-indicator="mental-clarity">
                     <h3 class="card-title">Mental Clarity</h3>
                     <p class="card-description">Focus, concentration, and cognitive sharpness</p>
@@ -321,13 +374,21 @@
                 <div class="outcome-content" id="outcomeContent">
                     <!-- Dynamically populated based on score -->
                 </div>
+                <p style="font-size: 0.85rem; color: var(--color-text-tertiary); text-align: center; margin-top: 2rem;">
+                    This snapshot reflects patterns, not diagnoses, and is designed to support informed conversations.
+                </p>
             </section>
 
             <!-- CTA Section -->
             <section class="cta-section">
+                <p
+                    style="text-align: center; color: var(--color-text-secondary); margin-bottom: 2rem; max-width: 600px; margin-left: auto; margin-right: auto;">
+                    If you’d like help interpreting these patterns or understanding what they mean for you personally,
+                    the next step is guided support.</p>
                 <div class="cta-primary">
                     <h3 class="cta-title">Get a structured explanation of your snapshot</h3>
-                    <p class="cta-description">Work with our team to understand these patterns and develop a personalized approach to regulation and recovery.</p>
+                    <p class="cta-description">Work with our team to understand these patterns and develop a
+                        personalized approach to regulation and recovery.</p>
                     <button class="cta-btn primary">Schedule a Consultation</button>
                 </div>
                 <div class="cta-secondary">
@@ -340,4 +401,5 @@
 
     <script src="script.js"></script>
 </body>
+
 </html>

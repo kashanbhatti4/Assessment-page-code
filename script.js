@@ -21,7 +21,7 @@ const assessmentState = {
 // ═══════════════════════════════════════════════════════════
 
 const insightMessages = [
-    { threshold: 0, message: "Begin selecting indicators to build a clearer picture..." },
+    { threshold: 0, message: "Select indicators to build a clearer picture of your system." },
     { threshold: 1, message: "Initial patterns are beginning to emerge..." },
     { threshold: 3, message: "Building a more complete understanding of your system..." },
     { threshold: 5, message: "Key patterns are becoming visible across multiple areas..." },
@@ -223,6 +223,22 @@ function handleOptionClick(event) {
 
     // Update state
     assessmentState.selections[indicator] = value;
+
+    // Module 1 Completion Check (Specific to Regulation & Stress)
+    const mod1Indicators = ['stress-response', 'recovery-capacity', 'nervous-system'];
+    const mod1Complete = mod1Indicators.every(ind => assessmentState.selections[ind]);
+
+    if (mod1Complete) {
+        const reinforcement = document.getElementById('mod1-reinforcement');
+        if (reinforcement && reinforcement.style.display === 'none') {
+            reinforcement.style.display = 'block';
+            reinforcement.style.opacity = '0';
+            setTimeout(() => {
+                reinforcement.style.transition = 'opacity 0.5s ease';
+                reinforcement.style.opacity = '1';
+            }, 10);
+        }
+    }
 
     // Update UI
     updateLiveInsight();
